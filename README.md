@@ -1,4 +1,4 @@
-# Inventario Fácil
+# Inventario Arzy
 Aplicación web académica para registrar, consultar, editar, eliminar y buscar productos.
 
 ## Ejecutar

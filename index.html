@@ -1,5 +1,59 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inventario Arzy</title><link rel="stylesheet" href="styles.css"></head><body>
-<header><p>GESTIÓN DE NEGOCIO</p><h1>Inventario Arzy</h1><span>Control sencillo de productos y existencias</span></header><main>
-<section class="stats"><article><span>Productos registrados</span><strong id="totalProducts">0</strong></article><article><span>Unidades disponibles</span><strong id="totalUnits">0</strong></article><article><span>Valor del inventario</span><strong id="inventoryValue">$0</strong></article></section>
-<section class="panel"><h2 id="formTitle">Registrar producto</h2><form id="productForm"><input type="hidden" id="productId"><label>Nombre<input id="name" required maxlength="60" placeholder="Ej. Cuaderno"></label><label>Categoría<input id="category" required maxlength="40" placeholder="Ej. Papelería"></label><label>Precio ($)<input id="price" type="number" min="0" step=".01" required></label><label>Cantidad<input id="quantity" type="number" min="0" step="1" required></label><button id="saveButton">Guardar producto</button><button type="button" id="cancelEdit" class="secondary hidden">Cancelar</button></form><p id="formMessage" role="status"></p></section>
-<section class="panel"><div class="heading"><h2>Productos del inventario</h2><input id="searchInput" type="search" placeholder="Buscar por nombre o categoría..."></div><div class="tablewrap"><table><thead><tr><th>Producto</th><th>Categoría</th><th>Precio</th><th>Cantidad</th><th>Acciones</th></tr></thead><tbody id="productTable"></tbody></table></div><p id="emptyState">Aún no hay productos. Registra el primero.</p></section><footer>Los datos se guardan localmente en este navegador.</footer></main><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Inventario Arzy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <p>GESTIÓN DE NEGOCIO</p>
+        <h1>Inventario Arzy</h1><span>Manejo de inventario y existencias</span>
+    </header>
+    <main>
+        <section class="stats">
+            <article><span>Productos registrados</span><strong id="totalProducts">0</strong></article>
+            <article><span>Unidades disponibles</span><strong id="totalUnits">0</strong></article>
+            <article><span>Valor del inventario</span><strong id="inventoryValue">$0</strong></article>
+        </section>
+        <section class="panel">
+            <h2 id="formTitle">Registrar producto</h2>
+            <form id="productForm"><input type="hidden" id="productId"><label>Nombre<input id="name" required
+                        maxlength="60" placeholder="Ej. Cuaderno"></label><label>Categoría<input id="category" required
+                        maxlength="40" placeholder="Ej. Papelería"></label><label>Precio ($)<input id="price"
+                        type="number" min="0" step=".01" required></label><label>Cantidad<input id="quantity"
+                        type="number" min="0" step="1" required></label><button id="saveButton">Guardar
+                    producto</button><button type="button" id="cancelEdit" class="secondary hidden">Cancelar</button>
+            </form>
+            <p id="formMessage" role="status"></p>
+        </section>
+        <section class="panel">
+            <div class="heading">
+                <h2>Productos del inventario</h2><input id="searchInput" type="search"
+                    placeholder="Buscar por nombre o categoría...">
+            </div>
+            <div class="tablewrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTable"></tbody>
+                </table>
+            </div>
+            <p id="emptyState">Aún no hay productos. Registra el primero.</p>
+        </section>
+        <footer>Los datos se guardan localmente en este navegador.</footer>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
